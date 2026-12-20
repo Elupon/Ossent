@@ -1,0 +1,38 @@
+OSSENT OS END USER AND PROPRIETARY BRAND LICENSE
+Copyright (c) 2026 ELUPON. All Rights Reserved.
+
+1. OWNERSHIP AND INTELLECTUAL PROPERTY
+Ossent, Ossent OS, ELUPON, including all associated names, logos, visual themes, 
+window manager configurations, custom installers, scripts, documentation, and 
+website materials ("the Software and Brand Assets"), are the exclusive intellectual 
+property of ELUPON ("the Author").
+
+2. PERMITTED USE
+The Author (Artem Sladkih) grants you a personal, non-exclusive, non-transferable license to 
+download, install, and run official builds of Ossent OS on compatible hardware 
+or virtual machines for personal or evaluation purposes.
+
+3. STRICT RESTRICTIONS (ANTI-PLAGIARISM)
+Without prior written permission from ELUPON, you are strictly prohibited from:
+a) Copying, modifying, or redistributing the visual design, UI themes, icons, 
+   logos, or custom scripts of Ossent OS as part of another product;
+b) Rebranding, renaming, or presenting Ossent OS (or any derivative work based 
+   on its custom components) as your own operating system or software;
+c) Using the names "ELUPON", "Ossent", or "Ossent OS" (or confusingly similar 
+   variations) in any software, domain, repository, or commercial offering;
+d) Selling, sublicensing, or commercially distributing Ossent OS or its 
+   proprietary components.
+
+4. OPEN-SOURCE COMPONENTS NOTICE
+Ossent OS incorporates third-party open-source software components (including the 
+Linux kernel and Tiny Core Linux base utilities), which remain governed by their 
+respective open-source licenses (such as GNU GPLv2). Those licenses apply solely 
+to the underlying open-source packages and do not grant any rights to ELUPON's 
+proprietary branding, artwork, or custom configurations.
+
+5. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL ELUPON 
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF 
+THE SOFTWARE.
